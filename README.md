@@ -1,6 +1,6 @@
 # CSC 8228 Privacy Aware Computing: Course Projects (Fall 2026)
 
-**Lavanya Kovi**, MS Computer Science, Georgia State University (lkovi1@student.gsu.edu)
+**Lavanya Kovi**, MS Computer Science, Georgia State University 
 **Instructor:** Dr. Zhipeng Cai
 
 This repository contains reproducible implementations, experiments and results for all four
