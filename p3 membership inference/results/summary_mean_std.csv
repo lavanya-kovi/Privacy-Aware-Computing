@@ -1,0 +1,7 @@
+,,target_epochs,target_epochs,target_train_acc,target_train_acc,target_test_acc,target_test_acc,auc,auc,tpr_at_5fpr,tpr_at_5fpr,test_tpr_at_thr,test_tpr_at_thr,test_fpr_at_thr,test_fpr_at_thr
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+procedure,attack,,,,,,,,,,,,,,
+early_stopping,loss_threshold,108.3333,34.3851,1.0,0.0,0.88,0.01,0.7818,0.0352,0.1533,0.0416,0.2567,0.3288,0.08,0.1136
+early_stopping,shadow_lr,108.3333,34.3851,1.0,0.0,0.88,0.01,0.8153,0.0411,0.15,0.0173,0.4567,0.185,0.1333,0.0153
+fixed,loss_threshold,600.0,0.0,1.0,0.0,0.88,0.02,0.7898,0.0289,0.1,0.0346,0.9767,0.0115,0.3667,0.0862
+fixed,shadow_lr,600.0,0.0,1.0,0.0,0.88,0.02,0.8377,0.0453,0.2067,0.0643,0.9733,0.0153,0.3733,0.0874

@@ -1,0 +1,8 @@
+{
+  "params": {
+    "n_iter": 6,
+    "grow": 0.15,
+    "beta": 0.05
+  },
+  "tau": -Infinity
+}

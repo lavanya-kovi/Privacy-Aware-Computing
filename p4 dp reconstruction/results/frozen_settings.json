@@ -1,0 +1,25 @@
+{
+  "prior_factor": {
+    "batch1_clip_only": 0.03,
+    "batch1_eps_1": 10.0,
+    "batch1_eps_16": 3.0,
+    "batch1_eps_4": 10.0,
+    "batch1_non_private": 0.03,
+    "batch2_clip_only": 0.03,
+    "batch2_eps_1": 3.0,
+    "batch2_eps_16": 1.0,
+    "batch2_eps_4": 1.0,
+    "batch2_non_private": 0.03,
+    "batch4_clip_only": 0.03,
+    "batch4_eps_1": 1.0,
+    "batch4_eps_16": 1.0,
+    "batch4_eps_4": 10.0,
+    "batch4_non_private": 0.03
+  },
+  "sigma2_floor": 0.0001,
+  "optimizer": "L-BFGS-B, box [0,1], maxiter 300",
+  "restarts": "class mean (prior) or 0.5 (plain) + 2 random; exact W/b ratio init for B=1, sigma=0",
+  "restart_selection": "lowest attack objective (no ground truth)",
+  "prior": "class-conditional pixel mean/variance from 800 public images (+0.01 variance floor)",
+  "submission_method": "prior"
+}

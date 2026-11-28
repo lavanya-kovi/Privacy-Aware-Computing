@@ -1,0 +1,34 @@
+{
+  "hidden_layers": [
+    64,
+    32
+  ],
+  "max_epochs": 600,
+  "patience": 10,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "adam",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "pools": {
+    "target_train": 100,
+    "target_val": 100,
+    "target_test": 100,
+    "shadow_dev": 900,
+    "attack_val": 300
+  },
+  "n_dev_shadows": 3,
+  "threshold_rule": "max(TPR-FPR) on calibration-shadow records",
+  "shadow_attack": "StandardScaler + LogisticRegression, C in {0.01,0.1,1,10} chosen on attack_val AUC",
+  "attack_features": [
+    "p_true",
+    "loss",
+    "entropy",
+    "max_prob",
+    "correct",
+    "class one-hot"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "params": {
+    "smooth": 0,
+    "seed_frac": 0.05,
+    "n_iter": 4,
+    "beta": 0.2
+  },
+  "tau": -Infinity
+}

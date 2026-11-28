@@ -1,0 +1,9 @@
+split,method,precision,recall,f1,coverage,runtime_s
+train,degree,0.056,0.056,0.056,1.0,0.0148
+train,fingerprint,0.9539,0.9539,0.9539,1.0,0.0452
+train,refined,1.0,1.0,1.0,1.0,0.1384
+train,structural,0.9222,0.9222,0.9222,1.0,0.0421
+val,degree,0.0522,0.0522,0.0522,1.0,0.0178
+val,fingerprint,0.9443,0.9443,0.9443,1.0,0.0509
+val,refined,1.0,1.0,1.0,1.0,0.1693
+val,structural,0.9225,0.9225,0.9225,1.0,0.0469
